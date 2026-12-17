@@ -1,5 +1,7 @@
 # Курсомір 💱
 
+[![CI](https://github.com/lebidPM/Kursomir/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lebidPM/Kursomir/actions/workflows/ci.yml)
+
 **Де в моєму місті найвигідніше купити або продати валюту, прямо зараз?**
 
 Вебзастосунок, який порівнює курси банків і обмінників міст України та показує найвигідніший варіант. Його розробляють ШІ-агенти (Claude Code) під керівництвом Project Manager за повним циклом SDLC і з управлінням проєктом за PMBOK 7.
