@@ -1,4 +1,7 @@
-import { getSupabaseConfig, type SupabaseConfigResult } from "./supabase/config";
+import {
+  getSupabaseConfig,
+  type SupabaseConfigResult,
+} from "./supabase/config";
 
 export const HEALTH_TIMEOUT_MS = 3000;
 const MAX_ERROR_LENGTH = 120;
@@ -78,7 +81,9 @@ export async function checkDatabaseHealth(
       return { ok: true, latencyMs };
     }
     const message = (await readErrorMessage(res)) ?? res.statusText;
-    const error = message ? `HTTP ${res.status}: ${message}` : `HTTP ${res.status}`;
+    const error = message
+      ? `HTTP ${res.status}: ${message}`
+      : `HTTP ${res.status}`;
     return {
       ok: false,
       latencyMs,
