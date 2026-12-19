@@ -1,0 +1,11 @@
+# Build output and dependencies
+.next/
+coverage/
+node_modules/
+package-lock.json
+next-env.d.ts
+
+# Documentation is written by the PM (tables, prose): do not reformat
+docs/
+backlog/
+*.md
